@@ -85,7 +85,7 @@ export default function Register() {
                   value={form.first_name}
                   onChange={handleChange}
                   className="w-full bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-                  placeholder="Nife"
+                  placeholder="John"
                   required
                 />
               </div>
@@ -97,7 +97,7 @@ export default function Register() {
                   value={form.last_name}
                   onChange={handleChange}
                   className="w-full bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-                  placeholder="K"
+                  placeholder="Doe"
                   required
                 />
               </div>
@@ -111,7 +111,7 @@ export default function Register() {
                 value={form.username}
                 onChange={handleChange}
                 className="w-full bg-gray-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-                placeholder="nife"
+                placeholder="john-doe"
                 required
               />
             </div>
